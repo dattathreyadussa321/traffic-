@@ -2,6 +2,8 @@ import argparse
 import os
 import sys
 from datetime import datetime
+import traci
+from sumolib import checkBinary
 
 
 if "SUMO_HOME" in os.environ:
